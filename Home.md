@@ -30,6 +30,8 @@ Content
 
 ###Sprint Planning
 *Sprint 1
+-scrum meeting1=2016/3/11
+-[[my internal link|scrum meeting]] 
 
 -sprint1 planing
 
