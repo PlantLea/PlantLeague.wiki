@@ -33,7 +33,7 @@ Content
 
 -sprint1 planing
 
--Scrum meeting1 2016/3/11 [[my internal link|scrum meeting]] 
+-Scrum meeting1 2016/3/11 [[my internal link|Scrum meeting(1、2周)]] 
 
 -Scrum meeting2 2016/3/18
 
