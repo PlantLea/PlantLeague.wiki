@@ -31,6 +31,12 @@ Content
 ###Sprint Planning
 *Sprint 1
 
+-sprint1 planing
+
+-Scrum meeting1 2016/3/11
+
+-Scrum meeting2 2016/3/18
+
 *Spring 2
 
 *Sprint 3
