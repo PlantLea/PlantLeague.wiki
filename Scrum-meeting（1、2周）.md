@@ -28,12 +28,31 @@
 -缺乏对scrum的理解；
 
 
-###scrum meeting2 2016/3/18
+###林可儿：
 
 *1、What did I accomplished since the last Scrum?
 
+-注册github账号，下载并安装git，学习如何使用github和git；
+
+-安装android SDK，初步了解app的开发过程；
+
+-负责ideal proposal中关于app的风险分析和向投资者简单的文字介绍
+
+-在github上建立wiki,并弄好相关的格式；
+
+确定了整个app的功能模块组成；
+
 *2、 What will I do until the next Scrum?
 
+-协助小组完成product backlog（小组交换评价）
+
+-协助小组完成Sprint1中的planing
+
+-学会在github上共享代码
 
 *3、What obstacles are impeding my progress?
+
+-缺乏对scrum过程的理解；
+
+-app功能过于复杂，难以写出代码实现。
 
