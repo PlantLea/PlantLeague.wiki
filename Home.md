@@ -13,7 +13,7 @@ Welcome to the PlantLeague wiki!
 *Do not use words such as design, textboxes, screens, pages etc
 
 ###Idea Proposal
-*Link
+*[[my internal link|Idea Proposal]] 
 
 ###Product Backlog
 *Link to the issues labelled by ‘Product Backlog’
