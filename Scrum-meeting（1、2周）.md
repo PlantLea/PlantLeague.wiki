@@ -1,31 +1,32 @@
 
-###scrum meeting1 2016/3/11
+###林淑英 scrum meeting1 2016/3/11 
 
 *1、What did I accomplished since the last Scrum?
--Idea proposal按照文档形式创建；
+-完成Idea proposal的特色分析；
 
--有在github上建立wiki,内容包括idea proposal；
+-搜索市面上相类似的APP
 
--建立了百度云盘存放相关资料；
+-理解APP的主要功能
 
--基本确定了整个app的功能模块组成；
+-学习github的使用
+
+-在wiki上参与编辑和创建内部链接
 
 *2、 What will I do until the next Scrum?
 
--完成product backlog（小组交换评价）
+-参与完成product backlog和参与小组互评
 
--完成Sprint1
+-明确sprint1的sprint planning
 
 *3、What obstacles are impeding my progress?
 -缺少头脑风暴所有的想法描述；
 
 -未按照规定格式建立wiki,不清楚wiki的使用；
 
--Idea proposal 建议上传链接而非具体的内容；
+-没能使wiki精简些，没有在wiki中使用链接；
 
--资料的获得不方便，建议将资料放在网络上，以方便共享；
+-缺乏对scrum的理解；
 
--app功能过于复杂，难以写出代码实现。
 
 ###scrum meeting2 2016/3/18
 
