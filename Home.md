@@ -1,6 +1,6 @@
 Welcome to the PlantLeague wiki!
 ###App name
-*植物联盟
+*植物联萌
 
 ###Team 
 ###Team members
@@ -17,6 +17,8 @@ Welcome to the PlantLeague wiki!
 
 ###Product Backlog
 *Link to the issues labelled by ‘Product Backlog’
+
+*[[my internal link|Product backlog]] 
 
 ###Architecture & Design
 *Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
@@ -112,5 +114,4 @@ Content
 *The organization of the wiki can be changed but all the components must be available
 
 *The size of the images on the wiki must be adapted
-
 
