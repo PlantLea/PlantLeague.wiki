@@ -40,7 +40,7 @@
 
 -在github上建立wiki,并弄好相关的格式；
 
-确定了整个app的功能模块组成；
+-帮助小组确定app的功能模块；
 
 *2、 What will I do until the next Scrum?
 
