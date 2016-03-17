@@ -33,7 +33,8 @@ Content
 
 -sprint1 planing
 
--Scrum meeting1 2016/3/11 [[my internal link|Scrum meeting(1、2周)]] 
+-Scrum meeting1 2016/3/11 
+*[[my internal link|Scrum meeting（1、2周）]] 
 
 -Scrum meeting2 2016/3/18
 
@@ -109,6 +110,5 @@ Content
 *The organization of the wiki can be changed but all the components must be available
 
 *The size of the images on the wiki must be adapted
-
 
 
