@@ -52,6 +52,8 @@
 
 *3、What obstacles are impeding my progress?
 
+-未协助小组按照规定格式建立wiki。
+
 -缺乏对scrum过程的理解；
 
 -app功能过于复杂，难以写出代码实现。
