@@ -38,7 +38,7 @@ Content
 
 -Scrum meeting1 2016/3/11 
 
-*[[my internal link|Scrum meeting（1、2周）]] 
+*[[my internal link|Scrum meeting（第1周）]] 
 
 -Scrum meeting2 2016/3/18
 
