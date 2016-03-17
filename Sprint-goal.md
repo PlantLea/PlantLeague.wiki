@@ -6,7 +6,7 @@
 
 ###Label
 
--Sprint 1 backlog
+**-Sprint 1 backlog**
             
 ###Decompose each story into tasks
 
@@ -28,37 +28,37 @@
 
 ###Assign the tasks to dev
 
-**-T1
+**-T1**
 
 *Developer: Lucas
 
 *Time: 4 Hours
 
-**-T2
+**-T2**
 
 *Developer: William
 
 *Time: 6 Hours (Implementation)
 
-**-T3
+**-T3**
 
 *Developer: William
 
 *Time: 9 Hours  (Research + Implementation)
 
-**-T4
+**-T4**
 
 *Developer: Eva
 
 *Time: 8 Hours
 
-**-T5
+**-T5**
 
 *Developer: Eva
 
 *Time: 8 Hours
 
-**-T6
+**-T6**
 
 *Developer: Lucas
 
