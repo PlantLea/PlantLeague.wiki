@@ -10,7 +10,7 @@
             
 ###Decompose each story into tasks
 
--US1
+**-US1**
 
 *T1 – Choose the images (30~40) we will use and upload them into the system
 
@@ -18,7 +18,7 @@
 
 *T3 - Implement the slide function to change the pictures
 
--US2
+**-US2**
 
 *T4 - Assign a sound to an image
 
@@ -28,37 +28,37 @@
 
 ###Assign the tasks to dev
 
--T1
+**-T1
 
 *Developer: Lucas
 
 *Time: 4 Hours
 
--T2
+**-T2
 
 *Developer: William
 
 *Time: 6 Hours (Implementation)
 
--T3
+**-T3
 
 *Developer: William
 
 *Time: 9 Hours  (Research + Implementation)
 
--T4
+**-T4
 
 *Developer: Eva
 
 *Time: 8 Hours
 
--T5
+**-T5
 
 *Developer: Eva
 
 *Time: 8 Hours
 
--T6
+**-T6
 
 *Developer: Lucas
 
