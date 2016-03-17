@@ -28,7 +28,7 @@
 -缺乏对scrum的理解；
 
 
-###林可儿：
+###林可儿 2016/3/11 
 
 *1、What did I accomplished since the last Scrum?
 
