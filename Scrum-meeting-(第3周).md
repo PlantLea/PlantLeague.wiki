@@ -8,6 +8,7 @@
 -帮助建立数据库
 *3、What obstacles are impeding my progress?
 -没有分清楚不同角色的功能需求  
+
 林可儿 2016/3/11
 
 *1、What did I accomplished since the last Scrum?  
@@ -28,6 +29,7 @@
 -帮助建立数据库  
 *3 - What obstacles are impeding my progress?  
 -没有分清楚不同角色的功能需求  
+
 黄煜晖 2016/3/11  
 
 *1、What did I accomplished since the last Scrum?  
