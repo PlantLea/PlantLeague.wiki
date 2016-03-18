@@ -79,7 +79,7 @@
 ① 对Scrum开发过程不是很理解
 ② 需要调整需求 
 
-黄煜晖 2016/3/17
+###黄煜晖 2016/3/17
 
 *1、What did I accomplished since the last Scrum?
 
