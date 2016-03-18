@@ -38,5 +38,4 @@ Assign the tasks to dev
 ●	#T6  
 ○	Developer: 练钊诚  
 ○	Time: 7 Hours (Research + Implementation)    
-......
 
