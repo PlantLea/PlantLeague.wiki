@@ -1,6 +1,6 @@
 Sprint goal
-List the US you will implement
-●	#US1    –register an account   
+List the US you will implement  
+●	#US1    –register an account     
 ●	#US2    –login to my account    
 
 Label  
