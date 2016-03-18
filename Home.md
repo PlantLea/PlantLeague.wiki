@@ -1,117 +1,90 @@
-Welcome to the PlantLeague wiki!
-###App name
-*植物联萌
+# **App Name**
+BetterUsed
+# **Team**
+Team member：  
+黄煜晖:469490762@qq.com  
+练钊诚:trainertv@163.com  
+陈伟滨:m18306675455@163.com  
+林可儿:1191023564@qq.com  
+林淑英:925337950@qq.com    
+scrum master：  练钊诚  
+product owner ： 陈伟滨  
+developer  ： everyone of the team  
+# Short description of the app  
+BetterUsed APP can provide a e-commerce platform of realizing the trade of Second-hand goods among students.It not only can solve some problems like wasting of used goods,but also help some students earn some extra gains.  
+# Idea Proposal
 
-###Team 
-###Team members
-*练钊诚 陈伟滨  黄煜晖 林可儿 林淑英
-###Pictures, emails and roles
+[Link](https://github.com/CHENWWWBB/PlantL/wiki/Idea-Proposal)  
+# Product Backlog
 
-###Short description of the app
-*In good English (not technical)
+Link to the issues labelled by ‘Product Backlog’  
+# Architecture & Design
 
-*Do not use words such as design, textboxes, screens, pages etc
+Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present  
+# Content
 
-###Idea Proposal
-*[[my internal link|Idea Proposal]] 
+Link to the content (questionnaire, pictures, links etc…)  
+This may be in GitHub issues and labelled as Content   
+We need to have access to all the content in one click!  
+# Sprint Planning
 
-###Product Backlog
-*Link to the issues labelled by ‘Product Backlog’
+[sprint 1](https://github.com/CHENWWWBB/PlantL/wiki/Sprint-Backlog)    
+Spring 2    
+Sprint 3    
+测试  
+# Scrums
 
-*[[my internal link|Product backlog]] 
+    Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted  
+    Sprint backlog 1  
+    Spring 2  
+    Sprint 3  
+    …  
 
-###Architecture & Design
-*Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
-Content
+# Demo & Retrospectives
 
-*Link to the content (questionnaire, pictures, links etc…)
+    Organized in inverse chronological order  
+    Demo & Retrospectives 3   
+    Demo & Retrospectives 2  
+    Demo & Retrospectives 1  
+    …  
 
-*This may be in GitHub issues and labelled as Content
+# Code
 
-*We need to have access to all the content in one click!
+    Link to the code. Be sure that all team members contribute to the code.  
 
-###Sprint Planning
+# Testing
 
-*Sprint 1
+    Link to bug reports organized by sprint  
+    Sprint 1  
+    Sprint 2  
+    Sprint 2  
+    …   
+    Reports on testing  
 
--sprint1 planing
+# Process description
 
--Scrum meeting1 2016/3/11 
+    Reflection on the process used during the project (to be done at the end of the semester)  
 
-*[[my internal link|Scrum meeting（第1周）]] 
+# Communications
 
--Scrum meeting2 2016/3/18
+    Description of all the team communication (chats, face-to-face meetings, SMS, social networks…)  
 
-*Spring 2
+# Calendar
 
-*Sprint 3
+    Link  
 
-*…
+# Tools
 
-###Scrums
-*Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+    List of tools for the project organized by Project Management, Technical and Communications tools  
+    List all the tools    
 
-*Sprint 1
+# NB:
 
-*Spring 2
-
-*Sprint 3
-
-*…
-
-###Demo & Retrospectives
-*Organized in inverse chronological order 
-
-*Demo & Retrospectives 3
-
-*Demo & Retrospectives 2
-
-*Demo & Retrospectives 1
-
-*…
-
-###Code
-*Link to the code. Be sure that all team members contribute to the code.
-
-###Testing
-*Link to bug reports organized by sprint
-
-*Sprint 1
-
-*Sprint 2
-
-*Sprint 2
-
-*…
-
-*Reports on testing
-
-###Process description
-*Reflection on the process used during the project (to be done at the end of the semester)
-
-###Communications
-*Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
-
-###Calendar 
-*Link
-
-###Tools
-*List of tools for the project organized by Project Management, Technical and Communications tools
-
-*List all the tools
-
-###NB: 
-*The organization of the wiki is important
-
-*The English is important
-
-*The form is important. It must be easy for the reader to go through all the material
-
-*Create pages if necessary to make the documentation easier to read
-
-*Please do not use long urls. Use short urls
-
-*The organization of the wiki can be changed but all the components must be available
-
-*The size of the images on the wiki must be adapted
+    The organization of the wiki is important  
+    The English is important  
+    The form is important. It must be easy for the reader to go through all the material   
+    Create pages if necessary to make the documentation easier to read  
+    Please do not use long urls. Use short urls  
+    The organization of the wiki can be changed but all the components must be available  
+    The size of the images on the wiki must be adapted  
 
