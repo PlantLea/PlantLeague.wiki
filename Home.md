@@ -7,7 +7,7 @@ Team member：
 陈伟滨:m18306675455@163.com  
 林可儿:1191023564@qq.com  
 林淑英:925337950@qq.com    
-scrum master：  练钊诚  
+scrum master：  黄煜晖  
 product owner ： 陈伟滨  
 developer  ： everyone of the team  
 # Short description of the app  
