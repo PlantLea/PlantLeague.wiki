@@ -9,14 +9,14 @@ Sprint 1 backlog
 Decompose each story into tasks  
 ●	#US1  
 ○	#T1  – design a register interface  
-○	#T2  - Implement the register function by coding
-○	#T3  - set up a database  
-○	#T4  - connect to database
+○	#T2  - Implement the register function by coding  
+○	#T3  - set up a database    
+○	#T4  - connect to database  
 
 ●	#US2  
-●	#T4 -  design a login interface  
-●	#T5   - Implement the login function by coding
-●	#T6  - set up a database 
+●	#T5 -  design a login interface  
+●	#T6   - Implement the login function by coding  
+●	#T7  - set up a database   
 
 
 Assign the tasks to dev  
