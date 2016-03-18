@@ -2,7 +2,7 @@
 ![link](https://github.com/CHENWWWBB/PlantL/blob/master/QQ%E5%9B%BE%E7%89%8720160317230937.png)  
 
 |id|story|priority|
-|-----|:----:|:----:|
+|-----|:-----------:|:----:|
 |1     |  As a buyer/seller,I hope I can register an account and login to my account    |   1   |
 |2     |  As a buyer/seller, I hope I can edit , modify and save my nickname and personal information |  2     |
 |3     |  As a seller,I hope I can  release the information of second-hand goods  | 3     |
