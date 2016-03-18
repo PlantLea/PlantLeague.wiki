@@ -1,9 +1,15 @@
--1	作为一个用户,我需要注册”植物联萌”账号来登录该qpp; Priority：20
+### 用例图
+![link](https://github.com/CHENWWWBB/PlantL/blob/master/QQ%E5%9B%BE%E7%89%8720160317230937.png)  
 
--2	作为一个用户,我需要登录”植物联萌”来操作该app的各项功能; Priority：15
-
--3	作为一个用户,我需要在”植物联萌”上传养植过程的照片及文字来分享我的养植心得;Priority：10
-
--4	作为一个用户,我需要在”植物联萌”上获取关于养植的信息来得到正确的养殖方法;Priority：5
-
--5	作为一个系统管理员,我需要发布图文结合的植物资料库和图片社区来帮助大家快速了解植物相关资料。Priority：	1
+|id|story|priority|
+|-----|:----:|:----:|
+|1     | I hope I can register an account and login to my account    |   1   |
+|2     | I hope I can own a personal center |    2   |
+|3     | I hope I can edit , modify and save my nickname and personal information |  3     |
+|4     | I hope I can  release the information of second-hand goods  | 4     |
+|5     | I hope I can find the information of second-hand goods that I need|  5     |  
+|6     | I hope I can see the text introduce , picture details and the price of the goods|  6     |  
+|7     | I hope I can order after  I knew the order details|  7     |    
+|8     | I hope I can pay by Alipay,Wechat pay or cash.|  8     |  
+|9     | I hope I can Confirm the goods after I got them|  9     |  
+|10    | I hope apply for after sales when I find somgthing wrong |  10     |  
