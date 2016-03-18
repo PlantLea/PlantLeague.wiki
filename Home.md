@@ -17,7 +17,7 @@ BetterUsed APP can provide a e-commerce platform of realizing the trade of Secon
 [Link](https://github.com/CHENWWWBB/PlantL/wiki/Idea-Proposal)  
 # Product Backlog
 
-[link](https://github.com/CHENWWWBB/PlantL/wiki/Produbt Backlog)  
+[link](https://github.com/PlantLea/PlantLeague/wiki/Product-backlog)  
 # Architecture & Design
 
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present  
