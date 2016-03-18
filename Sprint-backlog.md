@@ -17,7 +17,7 @@ Decompose each story into tasks
 ●	#T5 -  design a login interface  
 ●	#T6   - Implement the login function by coding  
 ●	#T7  - set up a database   
-
+○	#T8  - connect to database  
 
 Assign the tasks to dev  
 ●	#T1  
