@@ -79,3 +79,30 @@
 ① 对Scrum开发过程不是很理解
 ② 需要调整需求 
 
+黄煜晖 2016/3/17
+
+*1、What did I accomplished since the last Scrum?
+
+-注册github账号，下载并安装git，学习如何使用github和git；
+
+-填写ideal proposal中部分内容和功能的介绍
+
+-在github上建立wiki,并弄好相关的格式；
+
+-讨论分析和填写wiki
+
+*2、 What will I do until the next Scrum?
+
+-一起讨论如何完成界面功能（小组交换评价）
+
+-协助小组完成Sprint1中的planing
+
+-学会在github的wiki上上传表格
+
+*3、What obstacles are impeding my progress?
+
+-缺乏对scrum过程的理解；
+
+-app功能过于复杂，难以写出代码实现。
+
+
