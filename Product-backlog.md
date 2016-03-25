@@ -8,5 +8,5 @@
 |3     |  As a seller,I hope I can  release the information of second-hand goods  | 3     |
 |4     |  As a buyer,I hope I can find the information of second-hand goods that I need|  4     |  
 |5     |  As a buyer/seller,I hope I can see the text introduce , picture details and the price of the goods|  5     |  
-|7     |  As a buyer,I hope I can order after  I knew the order details|  6     |    
+|6     |  As a buyer,I hope I can order after  I knew the order details|  6     |    
 
