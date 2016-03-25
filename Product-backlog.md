@@ -1,12 +1,10 @@
-### 用例图
-![link](https://github.com/CHENWWWBB/PlantL/blob/master/QQ%E5%9B%BE%E7%89%8720160317230937.png)  
-
 |id|story|priority|
 |-----|:-----------:|:----:|
-|1     |  As a buyer/seller,I hope I can register an account and login to my account    |   1   |
-|2     |  As a buyer/seller, I hope I can input , edit and save my nickname and personal information |  2     |
-|3     |  As a seller,I hope I can  release the information of second-hand goods  | 3     |
-|4     |  As a buyer,I hope I can find the information of second-hand goods that I need|  4     |  
-|5     |  As a buyer/seller,I hope I can see the text introduce , picture details and the price of the goods|  5     |  
-|6     |  As a buyer,I hope I can order after  I knew the order details|  6     |    
+|1     |  As a buyer/seller,I hope I can register an account and login to my account    |   1   |  
+|2     |  As a visitor,I hope I can view the  the information of second-hand goods    |   2   |  
+|3     |  As a buyer/seller, I hope I can input , edit and save my nickname and personal information |  3     |
+|4     |  As a seller,I hope I can  release the information of second-hand goods  | 4     |
+|5     |  As a buyer,I hope I can find the information of second-hand goods that I need|  5     |  
+|6     |  As a buyer/seller,I hope I can see the text introduce , picture details and the price of the goods|  6     |  
+|7     |  As a buyer,I hope I can order after  I knew the order details|  7     |    
 
