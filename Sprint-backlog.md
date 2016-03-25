@@ -1,7 +1,10 @@
 Sprint goal
 List the US you will implement  
-●	#US1    –register an account     
-●	#US2    –login to my account    
+●	#US1    –注册一个账号     
+●	#US2    –登录   
+●	#US3    –编辑卖家个人信息  
+
+
 
 Label  
 Sprint 1 backlog  
