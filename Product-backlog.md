@@ -7,5 +7,5 @@
 |5     |  As a buyer/seller,I hope I can see the text introduce , picture details and the price of the goods|  5     |  
 |6     |  As a buyer,I hope I can order after  I knew the order details|  6     |      
 |7     |  As a visitor,I hope I can view the  the information of second-hand goods    |   7   |  
-|8     |  As a administrator,I hope I can  manage  the  the information of himself ,users and goods|   8   |   
+|8     |  As an administrator,I hope I can  manage  the  the information of himself ,users and goods|   8   |   
 
