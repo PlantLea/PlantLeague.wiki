@@ -61,9 +61,9 @@ Assign the tasks to dev
 ○	Developer:  林可儿  
 ○	Time: 7 Hours  
 ●	#T11  
-○	Developer:  陈伟滨   
+○	Developer:   练钊诚    
 ○	Time: 8 Hours  
 ●	#T12  
-○	Developer: 练钊诚  
+○	Developer:   陈伟滨  
 ○	Time: 7 Hours (Research + Implementation)  
 
