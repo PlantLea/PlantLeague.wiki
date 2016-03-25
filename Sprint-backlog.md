@@ -8,31 +8,31 @@ Sprint 1 backlog
 
 Decompose each story into tasks  
 ●	#US1  
-○	#T1  – design a register interface  
-○	#T2  - Implement the register function by coding  
-○	#T3  - 整合
+○	#T1  – 实现注册界面  
+○	#T2  - 架构    
+○	#T3  - 整合  
 
 ●	#US2  
-●	#T4 -  design a login interface  
-●	#T5   - Implement the login function by coding  
-●	#T6  - 整合  
+○	#T4  – 实现登陆界面  
+○	#T5  - 架构    
+○	#T6  - 整合 
 
 
 Assign the tasks to dev  
 ●	#T1  
-○	Developer: 练钊诚  
+○	Developer:   黄煜晖  
 ○	Time: 4 Hours  
 ●	#T2  
-○	Developer: 黄煜晖  
+○	Developer:   练钊诚    
 ○	Time: 5 Hours (Implementation)  
 ●	#T3  
-○	Developer: 陈伟滨  
+○	Developer:   林淑英  
 ○	Time: 5 Hours  (Research + Implementation)  
 ●	#T4  
-○	Developer:林可儿  
+○	Developer:  林可儿  
 ○	Time: 7 Hours  
 ●	#T5  
-○	Developer: 林淑英  
+○	Developer:  陈伟滨   
 ○	Time: 8 Hours  
 ●	#T6  
 ○	Developer: 练钊诚  
