@@ -2,32 +2,19 @@ Sprint goal
 List the US you will implement  
 ●	#US1    –register an account as a buyer/seller         
 ●	#US2    – login to my account  as a buyer/seller      
-●	#US3    –edit and save my nickname and personal information as a seller    
-●	#US4    –As a seller,I hope I can  release the information of second-hand goods     
-
 Label  
 Sprint 1 backlog  
 
 Decompose each story into tasks  
 ●	#US1  
-○	#T1  – 实现注册界面  
-○	#T2  - 架构    
-○	#T3  - 整合  
+○	#T1  – 实现注册界面（用户名、密码、确认密码、注册）    
+○	#T2  - 架构(注册成功/注册失败)      
+○	#T3  - 整合、测试    
 
 ●	#US2  
-○	#T4  – 实现登陆界面  
-○	#T5  - 架构    
-○	#T6  - 整合 
-
-●	#US3  
-○	#T7  – 实现卖家个人信息修改界面  
-○	#T8  - 架构    
-○	#T9  - 整合
-
-●	#US4  
-○	#T10  – 实现卖家发布商品信息界面  
-○	#T11  - 架构    
-○	#T12  - 整合
+○	#T4  – 实现登陆界面（用户名、密码、记住密码、登陆）    
+○	#T5  - 架构(登陆成功/登陆失败)   
+○	#T6  - 整合、测试  
 
 Assign the tasks to dev  
 ●	#T1  
@@ -48,22 +35,3 @@ Assign the tasks to dev
 ●	#T6  
 ○	Developer: 练钊诚  
 ○	Time: 7 Hours (Research + Implementation)    
-●	#T7  
-○	Developer:   黄煜晖  
-○	Time: 4 Hours  
-●	#T8  
-○	Developer:   练钊诚    
-○	Time: 5 Hours (Implementation)  
-●	#T9  
-○	Developer:   林淑英  
-○	Time: 5 Hours  (Research + Implementation)  
-●	#T10  
-○	Developer:  林可儿  
-○	Time: 7 Hours  
-●	#T11  
-○	Developer:   练钊诚    
-○	Time: 8 Hours  
-●	#T12  
-○	Developer:   陈伟滨  
-○	Time: 7 Hours (Research + Implementation)  
-
