@@ -5,7 +5,7 @@
  -协助小组完善product backlog与Sprint backlog； 
 
 *2、 What will I do until the next Scrum?
- -协助小组完成buyer，saler，vistor，manager功能模块的界面设计； 
+ -协助小组完成buyer，saler功能模块的界面设计； 
 
 *3、What obstacles are impeding my progress?
  -与小组成员缺乏沟通，导致课堂上的展示准备不充分；
@@ -41,7 +41,7 @@
  -协助小组完善product backlog与Sprint backlog；
 
 *2、 What will I do until the next Scrum?
- -协助小组完成buyer，saler，vistor，manager功能模块的界面设计； 
+ -协助小组完成buyer，saler功能模块的界面设计； 
 
 *3、What obstacles are impeding my progress?
  -与小组成员缺乏沟通
@@ -53,7 +53,7 @@
  -协助小组完善product backlog与Sprint backlog；
 
 *2、 What will I do until the next Scrum?
- -协助小组完成buyer，saler，vistor，manager功能模块的界面设计； 
+ -协助小组完成buyer，saler功能模块的界面设计； 
 
 *3、What obstacles are impeding my progress?
  -与小组成员缺乏沟通
