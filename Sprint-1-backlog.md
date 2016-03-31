@@ -1,4 +1,4 @@
-Sprint goal
+Sprint goal  
 List the US you will implement  
 ●	#US1    –register an account as a buyer/seller         
 ●	#US2    – login to my account  as a buyer/seller      
