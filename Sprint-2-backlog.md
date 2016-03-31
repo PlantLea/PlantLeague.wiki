@@ -19,13 +19,13 @@ Decompose each story into tasks
 Assign the tasks to dev  
 ●	#T7  
 ○	Developer:   黄煜晖  
-○	Time: 4 Hours  
+○	Time: 7 Hours  
 ●	#T8  
 ○	Developer:   练钊诚    
-○	Time: 5 Hours (Implementation)  
+○	Time: 8 Hours (Implementation)  
 ●	#T9  
 ○	Developer:   林淑英  
-○	Time: 5 Hours  (Research + Implementation)  
+○	Time: 8 Hours  (Research + Implementation)  
 ●	#T10  
 ○	Developer:  林可儿  
 ○	Time: 7 Hours  
