@@ -14,10 +14,10 @@ developer  ： everyone of the team
 BetterUsed APP can provide a e-commerce platform of realizing the trade of Second-hand goods among students.It not only can solve some problems like wasting of used goods,but also help some students earn some extra gains.  
 # Idea Proposal
 
-[Link](https://github.com/PlantLea/PlantLeague/wiki/Idea-Proposal)  
+[Idea Proposal](https://github.com/PlantLea/PlantLeague/wiki/Idea-Proposal)  
 # Product Backlog
 
-[link](https://github.com/PlantLea/PlantLeague/wiki/Product-backlog)  
+[Product Backlog](https://github.com/PlantLea/PlantLeague/wiki/Product-backlog)  
 # Architecture & Design
 
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present  
