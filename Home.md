@@ -29,7 +29,7 @@ We need to have access to all the content in one click!
 # Sprint Planning
 
 [sprint 1](https://github.com/CHENWWWBB/PlantL/wiki/Sprint-Backlog)    
-Spring 2    
+[Spring 2](https://github.com/PlantLea/PlantLeague/wiki/Sprint-2-backlog)      
 Sprint 3    
 测试  
 # Scrums
