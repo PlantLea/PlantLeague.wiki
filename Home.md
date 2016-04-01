@@ -28,7 +28,7 @@ This may be in GitHub issues and labelled as Content
 We need to have access to all the content in one click!  
 # Sprint Planning
 
-[sprint 1](https://github.com/CHENWWWBB/PlantL/wiki/Sprint-Backlog)    
+[Sprint 1](https://github.com/PlantLea/PlantLeague/wiki/Sprint-1-backlog)    
 [Spring 2](https://github.com/PlantLea/PlantLeague/wiki/Sprint-2-backlog)      
 Sprint 3    
 测试  
