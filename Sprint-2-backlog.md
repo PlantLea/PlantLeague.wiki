@@ -11,7 +11,7 @@ Decompose each story into tasks
 ○	#T8  - 架构(发布成功/发布失败)       
 ○	#T9  - 整合、测试    
 
-●	#US4 
+●	#US4   
 ○	#T10  – 实现商品详情界面（ display the text introduce , picture details and the price of the goods）    
 ○	#T11  - 架构(跳转成功/跳转失败)   
 ○	#T12  - 整合、测试  
