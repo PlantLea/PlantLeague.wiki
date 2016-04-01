@@ -36,7 +36,7 @@ Sprint 3
 
     Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted  
     Sprint backlog 1  
-    Spring 2  
+    Sprint 2  
     Sprint 3  
     …  
 
