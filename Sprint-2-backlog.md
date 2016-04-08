@@ -1,13 +1,13 @@
 Sprint goal  
 List the US you will implement  
-●	#US1    –As a seller,release the information of second-hand goods                 
+●	#US1    –完善登陆注册功能         
 Label  
 Sprint 2 backlog  
 
 Decompose each story into tasks  
 ●	#US1  
 ○	#T1  – 实现卖家发布商品信息界面(input the text introduce , picture details and the price of the goods )     
-○	#T2  - 架构(发布成功/发布失败)       
+○	#T2  - 架构       
 ○	#T3  - 整合、测试    
 
 Assign the tasks to dev  
