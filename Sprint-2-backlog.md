@@ -6,8 +6,8 @@ Sprint 2 backlog
 
 Decompose each story into tasks  
 ●	#US1  
-○	#T1  – 实现卖家发布商品信息界面(input the text introduce , picture details and the price of the goods )     
-○	#T2  - 架构       
+○	#T1  – 完善界面(input the text introduce , picture details and the price of the goods )     
+○	#T2  - 构建数据库       
 ○	#T3  - 整合、测试    
 
 Assign the tasks to dev  
