@@ -6,7 +6,7 @@ Sprint 2 backlog
 
 Decompose each story into tasks  
 ●	#US1  
-○	#T1  – 完善界面(input the text introduce , picture details and the price of the goods )     
+○	#T1  – 完善界面     
 ○	#T2  - 构建数据库       
 ○	#T3  - 整合、测试    
 
