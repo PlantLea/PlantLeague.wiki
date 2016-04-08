@@ -11,11 +11,6 @@ Decompose each story into tasks
 ○	#T8  - 架构(发布成功/发布失败)       
 ○	#T9  - 整合、测试    
 
-●	#US4   
-○	#T10  – 实现商品详情界面（ display the text introduce , picture details and the price of the goods）    
-○	#T11  - 架构(跳转成功/跳转失败)   
-○	#T12  - 整合、测试  
-
 Assign the tasks to dev  
 ●	#T7  
 ○	Developer:   黄煜晖  
@@ -26,12 +21,4 @@ Assign the tasks to dev
 ●	#T9  
 ○	Developer:   林淑英  
 ○	Time: 8 Hours  (Research + Implementation)  
-●	#T10  
-○	Developer:  林可儿  
-○	Time: 7 Hours  
-●	#T11  
-○	Developer:  陈伟滨   
-○	Time: 8 Hours  
-●	#T12  
-○	Developer: 练钊诚  
-○	Time: 7 Hours (Research + Implementation)    
+
