@@ -18,14 +18,6 @@ BetterUsed APP can provide a e-commerce platform of realizing the trade of Secon
 # Product Backlog
 
 [Product Backlog](https://github.com/PlantLea/PlantLeague/wiki/Product-backlog)  
-# Architecture & Design
-
-Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present  
-# Content
-
-Link to the content (questionnaire, pictures, links etc…)  
-This may be in GitHub issues and labelled as Content   
-We need to have access to all the content in one click!  
 # Sprint Planning
 
 [Sprint 1](https://github.com/PlantLea/PlantLeague/wiki/Sprint-1-backlog)    
