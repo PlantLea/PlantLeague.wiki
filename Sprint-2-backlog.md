@@ -1,6 +1,6 @@
 Sprint goal  
 List the US you will implement  
-●	#US1    –完善登陆注册功能         
+●	#US1    –作为买家，可以看到各个商品的图片和文字介绍        
 Label  
 Sprint 2 backlog  
 
