@@ -30,15 +30,16 @@ We need to have access to all the content in one click!
 
 [Sprint 1](https://github.com/PlantLea/PlantLeague/wiki/Sprint-1-backlog)    
 [Sprint 2](https://github.com/PlantLea/PlantLeague/wiki/Sprint-2-backlog)      
-Sprint 3    
-测试  
-# Scrums
+Sprint 3     
+# Scrums Meeting
+[Scrum meeting(第2周)]
+[Scrum meeting(第3周)]
+[Scrum meeting(第4周)]
+[Scrum meeting(第5周)]
+[Scrum meeting(第6周)]
+[Scrum meeting(第7周)]
+[Scrum meeting(第8周)]
 
-    Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted  
-    Sprint backlog 1  
-    Sprint 2  
-    Sprint 3  
-    …  
 
 # Demo & Retrospectives
 
