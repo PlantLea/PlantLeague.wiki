@@ -35,16 +35,16 @@ Assign the tasks to dev
 ●	#T3  
 ○	Developer:   林淑英  
 ○	Time: 8 Hours    
-●	#T4 
+●	#T4   
 ○	Developer:   林可儿  
 ○	Time: 7 Hours  
 ●	#T5  
 ○	Developer:   陈伟滨  
 ○	Time: 7 Hours  
-●	#T6  
+●	#T6    
 ○	Developer:   练钊诚 
 ○	Time: 7 Hours  
-●	#T7  
+●	#T7    
 ○	Developer:     林淑英
 ○	Time: 7 Hours  
 ●	#T8  
@@ -54,7 +54,7 @@ Assign the tasks to dev
 ○	Developer:   陈伟斌  
 ○	Time: 7 Hours  
 ●	#T10  
-○	Developer:   练钊诚 
+○	Developer:   练钊诚   
 ○	Time: 7 Hours  
 ●	#T11  
 ○	Developer:   林淑英  
