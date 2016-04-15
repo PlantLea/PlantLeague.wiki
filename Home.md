@@ -33,12 +33,12 @@ We need to have access to all the content in one click!
 Sprint 3     
 # Scrums Meeting
 [Scrum meeting(第2周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting%EF%BC%88%E7%AC%AC2%E5%91%A8%EF%BC%89)  
-[Scrum meeting(第3周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting-(%E7%AC%AC3%E5%91%A8))
-[Scrum meeting(第4周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting(%E7%AC%AC4%E5%91%A8))
-[Scrum meeting(第5周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting%EF%BC%88%E7%AC%AC5%E5%91%A8%EF%BC%89)
-[Scrum meeting(第6周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting(%E7%AC%AC6%E5%91%A8))
-[Scrum meeting(第7周)]
-[Scrum meeting(第8周)]
+[Scrum meeting(第3周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting-(%E7%AC%AC3%E5%91%A8))  
+[Scrum meeting(第4周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting(%E7%AC%AC4%E5%91%A8))  
+[Scrum meeting(第5周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting%EF%BC%88%E7%AC%AC5%E5%91%A8%EF%BC%89)  
+[Scrum meeting(第6周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting(%E7%AC%AC6%E5%91%A8))  
+[Scrum meeting(第7周)]  
+[Scrum meeting(第8周)]  
 
 
 # Demo & Retrospectives
