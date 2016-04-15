@@ -32,7 +32,7 @@ We need to have access to all the content in one click!
 [Sprint 2](https://github.com/PlantLea/PlantLeague/wiki/Sprint-2-backlog)      
 Sprint 3     
 # Scrums Meeting
-[Scrum meeting(第2周)]
+[Scrum meeting(第2周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting%EF%BC%88%E7%AC%AC2%E5%91%A8%EF%BC%89)
 [Scrum meeting(第3周)]
 [Scrum meeting(第4周)]
 [Scrum meeting(第5周)]
