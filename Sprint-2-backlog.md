@@ -12,7 +12,9 @@ Decompose each story into tasks
 ●	#US2    
 ○	#T3  – 完善数据库，添加商品信息表，实现与数据库的连接        
 ○	#T4  - 完成“卖家发布商品信息”界面布局的设计         
-○	#T5  - 实现控件背后的逻辑，使页面能进行跳转（点击“确定发布”按钮能将商品信息发布出去）     
+○	#T5  - 实现控件背后的逻辑，使页面能进行跳转（点击“确定发布”按钮能将商品信息发布出去） 
+○	#T6  - 整体测试   
+   
 
 Assign the tasks to dev    
 ●	#T1    
@@ -29,5 +31,7 @@ Assign the tasks to dev
 ○	Time: 7 Hours    
 ●	#T5  
 ○	Developer:   练钊诚  
-○	Time: 7 Hours  
-
+○	Time: 8 Hours  
+●	#T6  
+○	Developer:   林淑英  
+○	Time: 6 Hours  
