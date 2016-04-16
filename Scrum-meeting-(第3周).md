@@ -14,7 +14,7 @@
 *1、What did I accomplished since the last Scrum?   
 -进一步学习scrum过程；   
 -协助小组制定sprint backlog01；  
--协助小组完成app登录和注册界面的设计；      
+-开始着手关于app登录和注册界面的设计；      
    
 *2、 What will I do until the next Scrum?    
 -协助小组进一步对app的登录和注册界面进行优化；   
