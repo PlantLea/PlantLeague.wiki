@@ -17,17 +17,20 @@
 林淑英 2016/04/08
 
 *1、What did I accomplished since the last Scrum?  
- -实现与数据库的连接；
- -参与测试，找出bug；  
- -进一步学习git以及github的使用；        
- -协助小组进行demo02的录制，但不成功；   
+ -实现与数据库的连接；  
+ -参与测试，找出bug；    
+ -进一步学习git以及github的使用；          
+ -协助小组进行demo02的录制，但不成功；     
 
-*2、 What will I do until the next Scrum?
- -完善wiki的home页面；  
- -
+*2、 What will I do until the next Scrum?  
+ -完善wiki的home页面；    
+ -协助小组完善sprint 3 backlog；   
+ -协助小组完成卖家发布商品信息的界面；    
+ -协助小组完成买家的所有界面的设计；    
 
-*3、What obstacles are impeding my progress?
--对app的制作的参与度不够，与小组成员缺乏沟通 
+*3、What obstacles are impeding my progress?  
+ -在课堂上没有展示demo02；    
+ -与组员沟通不足导致任务没有按时完成；    
 
 陈伟滨 2016/04/08  
 
