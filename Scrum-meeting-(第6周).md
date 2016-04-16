@@ -1,15 +1,18 @@
-林可儿 2016/04/08
+林可儿 2016/3/25
 
-*1、What did I accomplished since the last Scrum?  
--；  
--协助小组完善product backlog与Sprint backlog；   
+*1、What did I accomplished since the last Scrum?    
+-继续学习git相关命令的使用，并尝试通过该命令上传文件到远程仓库中；          
+-协助小组完善“卖家发布商品信息”界面的优化（即.xml文件的修改）；     
+-协助小组完成Demo2的制作。        
 
-*2、 What will I do until the next Scrum?
--协助小组完成buyer，saler功能模块的界面设计； 
+*2、 What will I do until the next Scrum?  
+-协助小组完善sprint backlog03；  
+-协助小组完成“卖家发布商品信息”界面的设计；       
+-协助小组完成“查看商品详情”、“下订单”、“查看订单”界面的设计草图。        
 
-*3、What obstacles are impeding my progress?
--与小组成员缺乏沟通，导致课堂上的展示准备不充分；
--没有及时在课堂上向老师演示app的登录注册功能的运行情况。 
+*3、What obstacles are impeding my progress?  
+-由于实习，在校时间少，与小组成员缺乏沟通，导致课堂上的展示准备不充分；  
+-没有在课堂上展示Demo2。  
 
 林淑英 2016/04/08
 
