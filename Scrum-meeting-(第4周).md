@@ -1,15 +1,19 @@
 林可儿 2016/3/25
 
 *1、What did I accomplished since the last Scrum?  
- -协助小组完成app的注册登录界面设计；  
+ -协助小组进一步对app的登录和注册界面进行优化；
+ -协助小组完成Demo01的制作；  
  -协助小组完善product backlog与Sprint backlog；   
 
 *2、 What will I do until the next Scrum?  
- -协助小组完成buyer，saler功能模块的界面设计；   
-
+ -着手学习git命令的使用方法以及git和github的联系；  
+ -协助小组完成“卖家发布商品信息”和“主页”界面的设计草图；  
+ -协助小组完成“主页”界面的设计；  
+ -协助小组完善sprint backlog 02。     
+ 
 *3、What obstacles are impeding my progress?  
- -与小组成员缺乏沟通，导致课堂上的展示准备不充分；  
- -没有及时在课堂上向老师演示app的登录注册功能的运行情况。   
+ -因没有弄清老师的要求误把Demo1上传到code里面，而没有放置在wiki里面，导致不能及时在课堂上展示；  
+ -对目标用户定位不明确，导致登录注册界面一改再改。    
 
 林淑英 2016/3/25
 
