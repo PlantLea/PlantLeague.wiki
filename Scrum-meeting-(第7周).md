@@ -3,8 +3,8 @@
 *1、What did I accomplished since the last Scrum?    
 	进一步学习git和github的联系，通过git命令把相关代码文件上传到我们小组的仓库中；   
        进一步学习和了解scrum过程；  
-	协助小组完成登录后的主界面和卖家发布商品界面的设计草图；  
-	对app的卖家发布商品界面进行修改和美化；    
+	协助小组完成登录后的主界面的设计草图；  
+	进一步对app的卖家发布商品界面继续进行修改和美化；    
 	参与app项目的讨论，协助小组完善Sprint backlog 2和Demo2（因为没有程序没有运行成功，所以demo2也没有完成）。            
 
 *2、 What will I do until the next Scrum?    
