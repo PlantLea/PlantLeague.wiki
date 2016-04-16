@@ -17,11 +17,14 @@
 林淑英 2016/04/08
 
 *1、What did I accomplished since the last Scrum?
--协助小组完成app的注册登录界面设计，参与测试
--协助小组完善product backlog与Sprint backlog； 
+ -进一步完善“主页”模块；    
+ -进一步学习git以及github的使用；    
+ -协助小组编写卖家操作；    
+ -demo02的录制不成功；   
 
 *2、 What will I do until the next Scrum?
--协助小组完成buyer功能模块的界面设计； 
+ -完善wiki的home页面；  
+ -
 
 *3、What obstacles are impeding my progress?
 -对app的制作的参与度不够，与小组成员缺乏沟通 
