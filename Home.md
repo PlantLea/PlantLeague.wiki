@@ -30,7 +30,7 @@ BetterUsed APP can provide a e-commerce platform of realizing the trade of Secon
 [Scrum meeting(第4周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting(%E7%AC%AC4%E5%91%A8))  
 [Scrum meeting(第5周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting%EF%BC%88%E7%AC%AC5%E5%91%A8%EF%BC%89)  
 [Scrum meeting(第6周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting(%E7%AC%AC6%E5%91%A8))  
-[Scrum meeting(第7周)]  
+[Scrum meeting(第7周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting-(第7周))    
 [Scrum meeting(第8周)]  
 
 
