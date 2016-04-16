@@ -3,7 +3,7 @@
 *1、What did I accomplished since the last Scrum?    
 -继续学习git相关命令的使用，并尝试通过该命令上传文件到远程仓库中；          
 -协助小组完善“卖家发布商品信息”界面的优化（即.xml文件的修改）；     
--协助小组完成Demo2的制作。        
+-协助小组完成Demo2的制作（但没有完成）。        
 
 *2、 What will I do until the next Scrum?  
 -协助小组完善sprint backlog03；  
@@ -17,10 +17,10 @@
 林淑英 2016/04/08
 
 *1、What did I accomplished since the last Scrum?
- -进一步完善“主页”模块；    
- -进一步学习git以及github的使用；    
- -协助小组编写卖家操作；    
- -demo02的录制不成功；   
+ -实现与数据库的连接；
+ -参与测试，找出bug；  
+ -进一步学习git以及github的使用；        
+ -协助小组进行demo02的录制，但不成功；   
 
 *2、 What will I do until the next Scrum?
  -完善wiki的home页面；  
