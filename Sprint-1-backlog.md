@@ -13,7 +13,7 @@ Decompose each story into tasks
 
 ●	#US2  
 ○	#T4  – 实现登陆界面（用户名、密码、记住密码、登陆）的设计（layout.xml）      
-○	#T5  - 实现控件背后的逻辑，使页面进行跳转。(登陆成功/登陆失败)     
+○	#T5  - 实现控件背后的逻辑，使页面进行跳转(登陆成功/登陆失败)     
 ○	#T6  - 整合、测试  
 
 Assign the tasks to dev  
