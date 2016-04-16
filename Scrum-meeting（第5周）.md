@@ -19,13 +19,13 @@
 
 *1、What did I accomplished since the last Scrum?  
  -协助小组完善Sprint 2 backlog;    
- -协助小组完成登录后进入的主页以及卖家操作界面的设计；    
- -协助小组完成“主页”模块；   
+ -协助小组完善数据库的建立，即添加商品信息表；      
+ -参与测试，找出bug；    
 *2、 What will I do until the next Scrum?  
- -进一步完善“主页”模块；  
- -进一步学习git以及github的使用；  
- -协助小组编写卖家操作；  
- -协助小组完成demo02的录制；       
+ -实现与数据库的连接；  
+ -继续进行测试，找出bug并与小组沟通找出解决方法；  
+ -进一步学习git以及github的使用；      
+ -协助小组完成demo02的录制；         
 
 *3、What obstacles are impeding my progress?  
  -与小组成员的沟通不够；  
