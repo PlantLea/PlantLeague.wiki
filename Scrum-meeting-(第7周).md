@@ -51,13 +51,21 @@
 *3、What obstacles are impeding my progress?
 -与小组成员缺乏沟通   
 
-练钊诚 2016/4/15
+练钊诚 2016/4/15  
 
 *1、What did I accomplished since the last Scrum?  
--协助小组完善product backlog与Sprint backlog；   
+	熟悉Github，学习和了解Scrum过程；  
+	进行app的卖家发布商品功能模块的编码；  
+	参与app项目的讨论，协助小组完善Sprint backlog 02；   
+	收集相关材料；  
 
-*2、 What will I do until the next Scrum?  
--协助小组完成saler功能模块的界面设计；  
+*2、 What will I do until the next Scrum?   
+	着手进行下一demo的编码工作；  
+	参与app项目的讨论，协助小组完善Sprint backlog 03；   
+	整合代码和数据；  
+	进一步熟悉Scrum过程；  
 
 *3、What obstacles are impeding my progress?  
--与小组成员缺乏沟通  
+	由于要去实习所以空闲时间较少；  
+	编码过程中出现的bug  需要通过多次调试和解决问题；  
+	对Scrum 过程理解不够充分；  
