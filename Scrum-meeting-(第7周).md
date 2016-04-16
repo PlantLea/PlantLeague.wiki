@@ -16,13 +16,18 @@
        对scrum过程依然比较懵懂，导致不能很好地按照老师的要求进行app的制作。  
 林淑英 2016/4/15  
 
-*1、What did I accomplished since the last Scrum?  
--协助小组完善product backlog与Sprint backlog；   
+*1、What did I accomplished since the last Scrum?    
+ -完善wiki的home页面；      
+ -协助小组完善sprint 3 backlog；     
+ -协助小组完成卖家发布商品信息的界面；      
+ -协助小组完成买家的所有界面的设计；     
 
-*2、 What will I do until the next Scrum?  
--协助小组完成buyer功能模块的界面设计；    
+*2、 What will I do until the next Scrum?    
+-协助小组编写买家界面并用git命令上传代码；   
+-协助小组完成demo03的录制；       
 *3、What obstacles are impeding my progress?  
--对app的制作的参与度不够，与小组成员缺乏沟通   
+-Sprint 2 backlog没有按时完成任务，代码仍然有bug,demo02没有成功录制 ；  
+-对app制作的态度不够端正，没有很好的理解老师的要求；  
 
 陈伟滨 2016/4/15  
 
