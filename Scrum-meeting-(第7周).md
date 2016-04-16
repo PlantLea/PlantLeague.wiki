@@ -26,8 +26,8 @@
 *1、What did I accomplished since the last Scrum?  
 	进一步熟悉Github，学习和了解Scrum过程；  
 	协助小组完成app的卖家发布商品界面设计；  
-	参与app项目的讨论，协助小组完善Sprint backlog 02； 
-	进行团队成员进行的沟通协调；
+	参与app项目的讨论，协助小组完善Sprint backlog 02；   
+	进行团队成员进行的沟通协调；  
 	完善 wiki页面的home页；  
 
 *2、 What will I do until the next Scrum?   
