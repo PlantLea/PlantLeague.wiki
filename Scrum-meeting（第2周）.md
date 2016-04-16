@@ -40,24 +40,25 @@
   
 -在github上建立wiki,并弄好相关的格式；  
 
--帮助小组确定app的功能模块；  
+-帮助小组确定app的功能模块。    
 
 *2、 What will I do until the next Scrum?
 
--协助小组完成product backlog（小组交换评价）  
+-协助小组完成product backlog（小组交换评价）；    
 
--协助小组完成Sprint1中的planing  
+-协助小组完成Sprint1中的planing，即开始着手注册登录界面的设计；
 
--学会在github上共享代码  
+-学习并努力理解scrum过程。   
 
 *3、What obstacles are impeding my progress?  
  
--未协助小组按照规定格式建立wiki。  
+-未协助小组按照规定格式建立wiki；  
 
 -缺乏对scrum过程的理解；  
 
--app功能过于复杂，难以写出代码实现。  
+-对app预想的功能过于复杂，难以用代码实现。  
 ###陈伟滨 2016/3/11      
+
 *1 - What did I accomplished since the last Scrum?*
 
 ① Github使用；  
