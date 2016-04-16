@@ -16,7 +16,7 @@
 
 林淑英 2016/04/08
 
-*1、What did I accomplished since the last Scrum?
+*1、What did I accomplished since the last Scrum?  
  -实现与数据库的连接；
  -参与测试，找出bug；  
  -进一步学习git以及github的使用；        
