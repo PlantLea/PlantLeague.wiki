@@ -1,7 +1,7 @@
 林可儿 2016/3/25
 
 *1、What did I accomplished since the last Scrum?  
- -协助小组进一步对app的登录和注册界面进行优化；
+ -协助小组进一步对app的登录和注册界面进行优化；  
  -协助小组完成Demo01的制作；  
  -协助小组完善product backlog与Sprint backlog；   
 
