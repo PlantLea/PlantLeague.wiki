@@ -1,15 +1,14 @@
 林可儿 2016/4/15  
 
 *1、What did I accomplished since the last Scrum?    
-	进一步学习git和github的联系，通过git命令把相关代码文件上传到我们小组的仓库中；   
-       进一步学习和了解scrum过程；  
-	协助小组完成登录后的主界面的设计草图；  
-	进一步对app的卖家发布商品界面继续进行修改和美化；    
-	参与app项目的讨论，协助小组完善Sprint backlog 2和Demo2（因为没有程序没有运行成功，所以demo2也没有完成）。            
+	进一步学习git和github的联系，通过git命令把相关代码文件上传到我们小组的仓库中；     
+	协助小组完成查看商品详情”、“下订单”、“查看订单”界面的设计草图；    
+	对app的“卖家发布商品信息”界面进行修改和美化；      
+	参与app项目的讨论，继续协助小组完善Demo2（因为没有程序没有运行成功，所以demo2也没有完成）。            
 
 *2、 What will I do until the next Scrum?    
 	协助小组完成“查看商品详情”、“下订单”、“查看订单”的界面修改与美化并用git命令上传相关代码；  
-       协助小组完成Demo3和Sprint3。        
+       协助小组完成Demo3的制作和完善Sprint3。        
 
 *3、What obstacles are impeding my progress?  
        因为实习导致参与app制作的时间非常有限，与小组成员缺乏沟通，不能很好地传达老师的要求；  
