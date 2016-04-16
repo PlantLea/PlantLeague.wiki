@@ -30,7 +30,7 @@
 	完善 wiki页面的home页；  
 
 *2、 What will I do until the next Scrum?   
-	协助小组完成saler功能模块的界面设计；  
+	协助小组完成buyer功能模块（包括查看商品详情 进行下订单，查看订单等）的界面设计；  
 	参与app项目的讨论，协助小组完善Sprint backlog 03；   
 	完善 wiki页面的home页；  
 	进一步熟悉和学习Scrum过程；    
