@@ -21,7 +21,8 @@ BetterUsed APP can provide a e-commerce platform of realizing the trade of Secon
 # Sprint Planning
 
 [Sprint 1](https://github.com/PlantLea/PlantLeague/wiki/Sprint-1-backlog)    
-[Sprint 2](https://github.com/PlantLea/PlantLeague/wiki/Sprint-2-backlog)      
+[Sprint 2](https://github.com/PlantLea/PlantLeague/wiki/Sprint-2-backlog)  
+[Sprint 3](https://github.com/PlantLea/PlantLeague/wiki/Sprint-3--backlog)        
     
 # Scrums Meeting
 [Scrum meeting(第2周)](https://github.com/PlantLea/PlantLeague/wiki/Scrum-meeting%EF%BC%88%E7%AC%AC2%E5%91%A8%EF%BC%89)  
