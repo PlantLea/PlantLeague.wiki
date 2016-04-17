@@ -18,14 +18,15 @@
 林淑英 2016/3/25
 
 *1、What did I accomplished since the last Scrum?  
- -协助小组优化app的登录注册功能；  
+ -继续完善数据库和用例图的设计；
+ -作为机动人员为其他成员分担任务（登录界面的优化）；  
  -协助小组完成demo01的录制；   
  -了解git的使用方法、深入学习github的操作；   
 
 *2、 What will I do until the next Scrum?    
  -协助小组完善Sprint 2 backlog;  
- -协助小组完成登录后进入的主页以及卖家操作界面的设计；  
- -协助小组完成“主页”模块；   
+ -完善数据库的建立，即添加商品信息表；  
+ -参与测试，找出bug； 
 
 *3、What obstacles are impeding my progress?  
  -小组成员缺乏沟通 ;  
@@ -34,39 +35,39 @@
 陈伟滨 2016/3/25
 
 *1、What did I accomplished since the last Scrum?      
-	协助小组完成app的注册登录界面设计；     
-	协助小组完善product backlog与Sprint backlog；    
+	继续完善注册界面控件背后的逻辑，使页面能够成功跳转。  
+       组织小组录制Demo1。   
 
 *2、 What will I do until the next Scrum?  
-	协助小组完成saler功能模块的界面设计；    
-	参与app项目的讨论，协助小组完善Sprint backlog 02；   
-	进一步熟悉Github，学习和了解Scrum过程；   
+       协助小组成员开始着手设计app的“主页”与卖“家发布商品信息”的界面；  
+       参与app项目的讨论，协助小组完善Sprint backlog 02；  
+       完善 wiki页面的home页。    
 
 *3、What obstacles are impeding my progress?  
-	对app开发过程不熟悉，需要较长时间去学习，了解和实践     
-	Scrum过程的不了解  
-	使用android studio过程中的SDK等环境设置问题；  
+       虽然录制好了demo1，但没有在课堂上及时展示；  
+	对app开发过程不熟悉，需要较长时间去学习，了解和实践；        
+	使用android studio过程中的SDK等环境设置问题。    
 
 黄煜晖 2016/3/25
 
 *1、What did I accomplished since the last Scrum?   
--协助小组完成app的注册登录界面代码编写  
- -协助小组完善product backlog与Sprint backlog；  
-
-*2、 What will I do until the next Scrum?  
- -协助小组完成buyer，saler功能模块的界面设计；   
-
-*3、What obstacles are impeding my progress?  
+ -继续参与代码的整合和调试，直到完成sprint2的任务；  
+ -连接数据库；  
+ -参与Demo1的录制（作为视频的声音来源）。    
+*2、 What will I do until the next Scrum?   
+ -开始着手实现主页界面控件背后的逻辑，使页面能进行跳转（点击“发布”按钮能跳转到“卖家发布商品信息”界面）；   
+ -参与app项目的讨论，协助小组完善Sprint backlog 02。    
+*3、What obstacles are impeding my progress?    
  -与小组成员缺乏沟通  
 
 练钊诚 2016/3/25
 
 *1、What did I accomplished since the last Scrum?  
- -协助小组完成app的注册登录界面代码编写  
- -协助小组完善product backlog与Sprint backlog；  
+ -继续实现登录界面控件背后的逻辑，使页面能够成功跳转（登录成功/失败）；  
+ -协助小组成员优化数据库。
 
 *2、 What will I do until the next Scrum?  
- -协助小组完成buyer，saler功能模块的界面设计；   
-
+ -编写代码实现“卖家发布商品信息”界面控件背后的逻辑，使页面能进行跳转（点击“确定发布”按钮能将商品信息发布出去）；     
+ -解决小组成员使用git和github时遇到的各种问题。  
 *3、What obstacles are impeding my progress?  
- -与小组成员缺乏沟通  
+ -因实习繁忙导致该周期app制作的参与度较低，与其他小组成员缺乏交流；   
