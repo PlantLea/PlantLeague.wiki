@@ -36,7 +36,9 @@ BetterUsed APP can provide a e-commerce platform of realizing the trade of Secon
 
 # Demo & Retrospectives
 
-  [demo1](http://pan.baidu.com/s/1gfAVKqf)
+  [demo1](http://pan.baidu.com/s/1gfAVKqf)   
+  [demo2](http://pan.baidu.com/s/1nuBPzdB)    
+
 # Code
 
    [code](https://github.com/PlantLea/PlantLeague)  
