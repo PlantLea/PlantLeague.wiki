@@ -1,6 +1,6 @@
 Sprint goal  
 List the US you will implement    
-●	#US1    –完成登陆成功后的首页 （包括搜索框，部分商品展示框，底部分栏按钮：首页、发布、我）          
+●	#US1    –完成登陆成功后的首页 （包括部分商品展示框，底部分栏按钮：首页、发布、我）          
 ●	#US2    –卖家发布商品信息（包括商品名称，简介，图片，价格）  
 Label  
 Sprint 2 backlog    
