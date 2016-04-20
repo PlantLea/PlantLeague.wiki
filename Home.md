@@ -44,4 +44,6 @@ BetterUsed APP can provide a e-commerce platform of realizing the trade of Secon
 
 # Tools
 
-   Android Studio
+   Android Studio  
+   github  
+   teambition  
