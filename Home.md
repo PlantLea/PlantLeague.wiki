@@ -9,15 +9,19 @@ Team member：
 林淑英:925337950@qq.com    
 scrum master：  黄煜晖  
 product owner ： 陈伟滨  
-developer  ： everyone of the team  
+developer  ： everyone of the team    
+
+# Process  
+[项目流程](http://pan.baidu.com/s/1nvgXBwl)  
 # Short description of the app  
 BetterUsed APP can provide a e-commerce platform of realizing the trade of Second-hand goods among students.It not only can solve some problems like wasting of used goods,but also help some students earn some extra gains.  
 # Idea Proposal
 
 [Idea Proposal](https://github.com/PlantLea/PlantLeague/wiki/Idea-Proposal)  
-# Product Backlog
+# Product Backlog  
 
-[Product Backlog](https://github.com/PlantLea/PlantLeague/wiki/Product-backlog)  
+[Product Backlog](https://github.com/PlantLea/PlantLeague/wiki/Product-backlog)    
+[用例图](http://pan.baidu.com/s/1dF2mBSX)   
 # Sprint Planning
 
 [Sprint 1](https://github.com/PlantLea/PlantLeague/wiki/Sprint-1-backlog)    
