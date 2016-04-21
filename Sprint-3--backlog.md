@@ -27,7 +27,7 @@ Decompose each story into tasks
 
 Assign the tasks to dev  
 ●	#T1  
-○	Developer:   黄煜晖  
+○	Developer:   林可儿  
 ○	Time: 7 Hours  
 ●	#T2  
 ○	Developer:   练钊诚    
@@ -36,10 +36,10 @@ Assign the tasks to dev
 ○	Developer:   林淑英  
 ○	Time: 8 Hours    
 ●	#T4   
-○	Developer:   林可儿  
+○	Developer:   黄煜晖  
 ○	Time: 7 Hours  
 ●	#T5  
-○	Developer:   陈伟滨  
+○	Developer:   林可儿  
 ○	Time: 7 Hours  
 ●	#T6    
 ○	Developer:   练钊诚   
@@ -48,7 +48,7 @@ Assign the tasks to dev
 ○	Developer:   林淑英  
 ○	Time: 7 Hours  
 ●	#T8  
-○	Developer:   林可儿  
+○	Developer:   黄煜晖  
 ○	Time: 7 Hours  
 ●	#T9  
 ○	Developer:   陈伟滨  
@@ -60,6 +60,6 @@ Assign the tasks to dev
 ○	Developer:   林淑英  
 ○	Time: 7 Hours  
 ●	#T12  
-○	Developer:   林可儿  
+○	Developer:   陈伟滨  
 ○	Time: 7 Hours  
 
