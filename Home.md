@@ -41,7 +41,7 @@ BetterUsed APP can provide a e-commerce platform of realizing the trade of Secon
 
   [demo1](http://pan.baidu.com/s/1gfAVKqf)   
   [demo2](http://pan.baidu.com/s/1nuBPzdB)    
-  [demo3](http://pan.baidu.com/s/1skFLid3)      
+  [demo3](http://pan.baidu.com/s/1jIETG6E)       
 
 # Code
 
