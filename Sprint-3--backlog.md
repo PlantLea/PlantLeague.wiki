@@ -7,15 +7,12 @@ Sprint 3 backlog
 
 Decompose each story into tasks  
 ●	#US1  
-○	#T1  – UI view（layout.xml）    
-○	#T2  - entity  (data)     
-○	#T3  - business logic   
-○	#T4  - adapter   
+○	#T1  – 完成“买家查看商品详情”界面布局的设计（layout.xml）    
+○	#T2  - 实现控件背后的逻辑，使页面进行跳转    
 ●	#US2  
-○	#T5  – UI view（layout.xml）    
-○	#T6  - entity  (data)     
-○	#T7  - business logic   
-○	#T8  - adapter  
+○	#T3  – 完成“买家将商品加进购物车”界面布局的设计（layout.xml）     
+○	#T4  - 实现控件背后的逻辑，使页面进行跳转    
+○	#T5  - 整合测试
 
 
 
@@ -27,21 +24,11 @@ Assign the tasks to dev
 ○	Developer:   练钊诚    
 ○	Time: 7 days  
 ●	#T3  
-○	Developer:   林淑英  
+○	Developer:   林可儿 林淑英  
 ○	Time: 7 days    
 ●	#T4   
 ○	Developer:   黄煜晖  陈伟滨  
 ○	Time: 7 days    
 ●	#T5  
-○	Developer:   林可儿  
+○	Developer:     练钊诚  
 ○	Time: 7 days   
-●	#T6  
-○	Developer:   练钊诚 黄煜晖  
-○	Time: 7 days    
-●	#T7  
-○	Developer:   林淑英  
-○	Time: 7 days    
-●	#T8   
-○	Developer:   黄煜晖  陈伟滨   
-○	Time: 7 days    
-
