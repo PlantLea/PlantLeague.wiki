@@ -23,14 +23,11 @@ Assign the tasks to dev
 ○	Developer:   黄煜晖      
 ○	Time: 8 Hours (Implementation)  
 ●	#T3    
-○	Developer:   林淑英     
-○	Time: 8 Hours  (Research + Implementation)    
+○	Developer:   林淑英   林可儿   
+○	Time: 8 Hours  (Research + Implementation)      
 ●	#T4   
-○	Developer:   陈伟滨 林可儿  
-○	Time: 7 Hours    
-●	#T5  
-○	Developer:   练钊诚  
-○	Time: 8 Hours  
-●	#T6  
-○	Developer:   林淑英  
-○	Time: 6 Hours  
+○	Developer:   练钊诚    
+○	Time: 8 Hours    
+●	#T5   
+○	Developer:   林淑英    
+○	Time: 6 Hours    
