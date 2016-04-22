@@ -21,7 +21,7 @@ BetterUsed APP can provide a e-commerce platform of realizing the trade of Secon
 # Product Backlog  
 
 [Product Backlog](https://github.com/PlantLea/PlantLeague/wiki/Product-backlog)    
-[用例图](http://pan.baidu.com/s/1dF2mBSX)   
+[用例图](http://pan.baidu.com/s/1nvb7XhB)   
 # Sprint Planning
 
 [Sprint 1](https://github.com/PlantLea/PlantLeague/wiki/Sprint-1-backlog)    
