@@ -1,11 +1,11 @@
 林淑英 2016/3/17
 
-*1、What did I accomplished since the last Scrum?   
--开始着手建立数据库，并添加登录表和注册表；  
+*1、What did I accomplished since the last Scrum?     
+-开始着手关于app登录和注册界面的设计；  
 -学习scrum过程；  
 -设计用例图；  
 *2、 What will I do until the next Scrum?  
--继续完善数据库和用例图的设计；  
+-继续完善用例图的设计；  
 -作为机动人员为任务比较繁重的成员分担。    
 *3、What obstacles are impeding my progress?   
 -用例图不准确，没有分清楚不同角色的功能需求；      
