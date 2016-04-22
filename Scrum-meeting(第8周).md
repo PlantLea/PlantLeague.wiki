@@ -17,7 +17,8 @@
 *1、What did I accomplished since the last Scrum?  
   
 -协助小组编写买家界面并用git命令上传代码；   
--协助小组完成demo03的录制；    
+-协助小组完成demo03的录制；     
+-制作答辩所需的PPT；   
 *2、 What will I do until the next Scrum?  
 
      
