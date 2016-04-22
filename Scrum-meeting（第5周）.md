@@ -18,11 +18,9 @@
 林淑英 2016/3/25
 
 *1、What did I accomplished since the last Scrum?  
- -协助小组完善Sprint 2 backlog;    
- -协助小组完善数据库的建立，即添加商品信息表；      
+ -协助小组完善Sprint 2 backlog;           
  -参与测试，找出bug；    
-*2、 What will I do until the next Scrum?  
- -实现与数据库的连接；  
+*2、 What will I do until the next Scrum?      
  -继续进行测试，找出bug并与小组沟通找出解决方法；  
  -进一步学习git以及github的使用；      
  -协助小组完成demo02的录制；         
