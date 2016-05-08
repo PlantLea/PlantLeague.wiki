@@ -45,8 +45,7 @@
 -协助组长完成组与组之间结对评价各自的product backlog,并提交需求验证报告；  
 -对其他组员做出的注册和登录界面的代码进行整合和调试，尝试找出bug。  
 *2、 What will I do until the next Scrum?  
--继续参与代码的整合和调试，直到完成sprint2的任务；  
--连接数据库；    
+-继续参与代码的整合和调试，直到完成sprint2的任务；     
 -参与Demo1的录制（作为视频的声音来源）。     
 *3、What obstacles are impeding my progress?  
 -没有分清楚不同角色的功能需求   
@@ -58,7 +57,6 @@
 -协助小组完善sprint backlog 1；  
 *2、 What will I do until the next Scrum?  
 -继续实现登录界面控件背后的逻辑，使页面能够成功跳转（登录成功/失败）；  
--帮助建立数据库  
 *3、What obstacles are impeding my progress? 
 -因为实习与小组缺乏交流，导致不能按时完成小组这个星期的任务； 
 -没有分清楚不同角色的功能需求。  
