@@ -50,8 +50,7 @@
 黄煜晖 2016/3/25
 
 *1、What did I accomplished since the last Scrum?   
- -继续参与代码的整合和调试，直到完成sprint2的任务；  
- -连接数据库；  
+ -继续参与代码的整合和调试，直到完成sprint2的任务；    
  -参与Demo1的录制（作为视频的声音来源）。    
 *2、 What will I do until the next Scrum?   
  -开始着手实现主页界面控件背后的逻辑，使页面能进行跳转（点击“发布”按钮能跳转到“卖家发布商品信息”界面）；   
@@ -63,7 +62,6 @@
 
 *1、What did I accomplished since the last Scrum?  
  -继续实现登录界面控件背后的逻辑，使页面能够成功跳转（登录成功/失败）；  
- -协助小组成员优化数据库。
 
 *2、 What will I do until the next Scrum?  
  -编写代码实现“卖家发布商品信息”界面控件背后的逻辑，使页面能进行跳转（点击“确定发布”按钮能将商品信息发布出去）；     
