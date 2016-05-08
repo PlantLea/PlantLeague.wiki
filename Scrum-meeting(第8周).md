@@ -3,6 +3,7 @@
 *1、What did I accomplished since the last Scrum?    
 	协助小组完成“查看商品详情”、“下订单”、“查看订单”的界面修改与美化并用git命令上传相关代码；  
        协助小组完成Demo3的制作和完善Sprint3；
+       完成software development reflection文档及整理所有文档；    
        制作答辩的ppt。         
 
 *2、 What will I do until the next Scrum?    
@@ -18,7 +19,8 @@
   
 -协助小组编写买家界面并用git命令上传代码；   
 -协助小组完成demo03的录制；     
--制作答辩所需的PPT；   
+-协助小组制作答辩所需的PPT；
+-完成测试文档   
 *2、 What will I do until the next Scrum?  
 
      
@@ -32,7 +34,7 @@
 	协助小组完成buyer功能模块（包括查看商品详情 进行下订单，查看订单等）的界面设计；  
 	参与app项目的讨论，协助小组完善Sprint backlog 03；   
 	完善 wiki页面的home页；  
-	进一步熟悉和学习Scrum过程；    
+	完成架构文档。      
 
 *2、 What will I do until the next Scrum?  
 
@@ -45,10 +47,11 @@
 黄煜晖 2016/4/15    
 
 *1、What did I accomplished since the last Scrum?  
--协助小组完善product backlog与Sprint backlog；   
+-协助组员编写实现控件背后的逻辑，使页面进行跳转的代码；
+-完成需求验证文档；   
 
 *2、 What will I do until the next Scrum?  
--协助小组完成buyer功能模块的界面设计；   
+-
 
 *3、What obstacles are impeding my progress?
 -与小组成员缺乏沟通   
@@ -56,8 +59,7 @@
 练钊诚 2016/4/15  
 
 *1、What did I accomplished since the last Scrum?  
-	着手进行下一demo的编码工作；  
-	参与app项目的讨论，协助小组完善Sprint backlog 03；   
+	着手继续进行编码工作；    
 	整合代码和数据；  
 	进一步熟悉Scrum过程；  
 
