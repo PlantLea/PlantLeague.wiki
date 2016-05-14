@@ -53,23 +53,23 @@
 黄煜晖 2016/3/25
 
 *1、What did I accomplished since the last Scrum?   
--协助小组完成app的注册登录界面代码编写  
- -协助小组完善product backlog与Sprint backlog；  
-
+ -开始着手编码实现控件背后的逻辑，使页面能进行跳转（点击“发布”按钮能跳转到“卖家发布商品信息”界面）；  
+ -参与app项目的讨论，协助小组完善Sprint backlog 02；  
 *2、 What will I do until the next Scrum?  
- -协助小组完成buyer，saler功能模块的界面设计；   
-
+ -继续编码实现控件背后的逻辑，使页面能进行跳转（点击“发布”按钮能跳转到“卖家发布商品信息”界面）；   
+ -协助小组参与demo2的制作。
 *3、What obstacles are impeding my progress?  
- -与小组成员缺乏沟通  
+ -与小组成员缺乏沟通。   
 
 练钊诚 2016/3/25
 
 *1、What did I accomplished since the last Scrum?  
- -协助小组完成app的注册登录界面代码编写  
- -协助小组完善product backlog与Sprint backlog；  
+ -开始编码实现控件背后的逻辑，使页面能进行跳转（点击“确定发布”按钮能将商品信息发布出去） ；  
+ -参与app项目的讨论，协助小组完善Sprint backlog 02。  
 
 *2、 What will I do until the next Scrum?  
- -协助小组完成buyer，saler功能模块的界面设计；   
+ -继续编码实现控件背后的逻辑，使页面能进行跳转（点击“确定发布”按钮能将商品信息发布出去） ；  
+ -为小组其他成员排解难题。  
 
 *3、What obstacles are impeding my progress?  
- -与小组成员缺乏沟通  
+ -因为实习，参与app制作的时间较少，与小组成员也缺乏沟通。  
