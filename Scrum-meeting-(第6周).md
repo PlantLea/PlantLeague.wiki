@@ -51,17 +51,19 @@
 	有些任务分配不是很明确 需要进一步沟通协调；  
  
 
-黄煜晖 2016/04/08
+黄煜晖 2016/04/08  
 
-*1、What did I accomplished since the last Scrum?
--协助小组完成app的注册登录界面代码编写
--协助小组完善product backlog与Sprint backlog； 
+*1、What did I accomplished since the last Scrum?  
+-继续编码实现控件背后的逻辑，使页面能进行跳转（点击“发布”按钮能跳转到“卖家发布商品信息”界面）；  
+-参与demo2的录制（作为视频声音的来源）；  
 
-*2、 What will I do until the next Scrum?
--协助小组完成buyer，saler功能模块的界面设计； 
+*2、 What will I do until the next Scrum?  
+-协助小组完成sprint backlog03；  
+-编码实现控件背后的逻辑，使页面进行跳转。  
 
-*3、What obstacles are impeding my progress?
--与小组成员缺乏沟通 
+*3、What obstacles are impeding my progress?  
+-对scrum过程运用的不是特别熟悉，需要较长时间和精力去学习，了解和实践；  
+-与小组其他成员缺乏沟通。  
 
 练钊诚 2016/04/08
 *1、What did I accomplished since the last Scrum?    
