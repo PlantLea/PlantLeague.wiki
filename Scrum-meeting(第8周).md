@@ -47,14 +47,17 @@
 黄煜晖 2016/4/15    
 
 *1、What did I accomplished since the last Scrum?  
--协助组员编写实现控件背后的逻辑，使页面进行跳转的代码；
+-继续编码实现控件背后的逻辑，使页面进行跳转；    
+-参与demo3的制作；  
+-学习git和github的使用方法。   
 -完成需求验证文档；   
 
 *2、 What will I do until the next Scrum?  
--
+
 
 *3、What obstacles are impeding my progress?
--与小组成员缺乏沟通   
+-完成的任务中仍然存在许多bug，需要其他组员的协助；  
+-未能及时完成需求验证文档。   
 
 练钊诚 2016/4/15  
 
