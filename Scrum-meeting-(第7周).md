@@ -49,16 +49,20 @@
 	完成demo过程中出现的bug  需要通过多次测试和调试；    
 	有些任务分配不是很明确 需要进一步沟通协调；    
 
-黄煜晖 2016/4/15    
+黄煜晖 2016/4/15     
 
-*1、What did I accomplished since the last Scrum?  
--协助小组完善product backlog与Sprint backlog；   
+*1、What did I accomplished since the last Scrum?    
+-协助小组完善sprint backlog；  
+-编码实现控件背后的逻辑，使页面进行跳转。     
 
-*2、 What will I do until the next Scrum?  
--协助小组完成buyer功能模块的界面设计；   
+*2、 What will I do until the next Scrum?    
+-继续编码实现控件背后的逻辑，使页面进行跳转；    
+-参与demo2的制作；  
+-学习git和github的使用方法。      
 
-*3、What obstacles are impeding my progress?
--与小组成员缺乏沟通   
+*3、What obstacles are impeding my progress?  
+-由于空闲时间较少，导致没有及时完成组长分配的任务。
+-与其他组员仍然沟通讨论得太少。  
 
 练钊诚 2016/4/15  
 
