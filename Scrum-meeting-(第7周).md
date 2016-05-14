@@ -57,7 +57,7 @@
 
 *2、 What will I do until the next Scrum?    
 -继续编码实现控件背后的逻辑，使页面进行跳转；    
--参与demo2的制作；  
+-参与demo3的制作；  
 -学习git和github的使用方法。      
 
 *3、What obstacles are impeding my progress?  
