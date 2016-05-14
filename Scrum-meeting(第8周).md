@@ -55,7 +55,7 @@
 *2、 What will I do until the next Scrum?  
 
 
-*3、What obstacles are impeding my progress?
+*3、What obstacles are impeding my progress?  
 -完成的任务中仍然存在许多bug，需要其他组员的协助；  
 -未能及时完成需求验证文档。   
 
