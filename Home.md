@@ -58,3 +58,7 @@ BetterUsed APP can provide a e-commerce platform of realizing the trade of Secon
 # Software Process Reflection  
  
 [Software Development Reflection](https://github.com/PlantLea/PlantLeague/wiki/Software-Process-Reflection)  
+
+#用户手册
+
+[用户手册](http://pan.baidu.com/s/1mim0FpA)  
